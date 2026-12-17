@@ -1,3 +1,5 @@
+# sampleプログラム
+```c
 #include "mbed.h"
 #include "PID_Control.hpp" 
 
@@ -92,3 +94,4 @@ int main() {
         ThisThread::sleep_for(50ms);
     }
 }
+```
